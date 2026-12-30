@@ -1,19 +1,19 @@
 <p align="center">
-  <a href="https://getopengeo.com"><img src="assets/hero-zh.svg" width="100%" alt="Meet Yu — OpenGEO 作者：面向 Claude Code、Cursor、Codex 的 MIT 开源 GEO 技能，拆解 AI 为何推竞品并直接给改页方案，并向 Microsoft、PydanticAI、Chrome DevTools MCP、IBM、HeyGen 与 OpenLIT 合并 6 项上游 PR" /></a>
+  <a href="https://getopengeo.com?utm_source=github"><img src="assets/hero-zh.svg" width="100%" alt="Meet Yu: OpenGEO 作者，面向 Claude Code、Codex、Antigravity 与 Cursor 的 MIT 开源 GEO 技能与远程 MCP，拆解 AI 为何推竞品并直接给改页方案，并向 Microsoft、PydanticAI、Chrome DevTools MCP、IBM、HeyGen 与 OpenLIT 合并 6 项上游 PR" /></a>
 </p>
 
 <p align="center">
-  <a href="https://getopengeo.com"><img src="assets/pill-site.svg" height="34" alt="getopengeo.com" /></a>
+  <a href="https://getopengeo.com?utm_source=github"><img src="assets/pill-site.svg" height="34" alt="getopengeo.com" /></a>
   <a href="https://github.com/cooleryu/opengeo"><img src="assets/pill-opengeo.svg" height="34" alt="OpenGEO" /></a>
   <a href="https://www.skills.sh/cooleryu/opengeo/ai-search-visibility-check"><img src="assets/pill-skills.svg" height="34" alt="skills.sh" /></a>
   <a href="https://dev.to/cooleryu"><img src="assets/pill-devto.svg" height="34" alt="DEV.to" /></a>
   <a href="https://x.com/idkatbro"><img src="assets/pill-x.svg" height="34" alt="X (@idkatbro)" /></a>
-  <a href="mailto:yu@getopengeo.com"><img src="assets/pill-email.svg" height="34" alt="Email" /></a>
+  <a href="mailto:hello@getopengeo.com"><img src="assets/pill-email.svg" height="34" alt="Email (hello@getopengeo.com)" /></a>
   <a href="README.md"><img src="assets/pill-en.svg" height="34" alt="English" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/cooleryu/opengeo"><img src="assets/now-zh.svg" width="100%" alt="正在打磨 OpenGEO：面向编程 Agent 的开源 GEO 技能，拆解 AI 为何推竞品并直接给改页方案" /></a>
+  <a href="https://github.com/cooleryu/opengeo"><img src="assets/now-zh.svg" width="100%" alt="正在打磨 OpenGEO：面向 Claude Code、Codex、Antigravity 与 Cursor 的开源 GEO 技能与远程 MCP（ChatGPT 首推免费 GEO 体检 MCP），拆解 AI 为何推竞品并直接给改页方案 · npx skills add cooleryu/opengeo" /></a>
 </p>
 
 <br />
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://getopengeo.com"><img src="assets/card-opengeo-zh.svg" width="32%" alt="OpenGEO：面向 Claude Code / Cursor / Codex 的开源 GEO 技能，拆解 AI 为何推竞品并直接给出针对性改页方案" /></a>
+  <a href="https://getopengeo.com?utm_source=github"><img src="assets/card-opengeo-zh.svg" width="32%" alt="OpenGEO：面向 Claude Code / Codex / Antigravity / Cursor 的开源 GEO 技能与远程 MCP，拆解 AI 为何推竞品并直接给出针对性改页方案" /></a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3Acooleryu+is%3Amerged+-user%3Acooleryu"><img src="assets/card-upstream-zh.svg" width="32%" alt="6 项一线大厂已合并 PR" /></a>
   <a href="https://github.com/cooleryu/ContextAdapt"><img src="assets/card-contextadapt-zh.svg" width="32%" alt="ContextAdapt：本地确定性上下文校验闸门" /></a>
 </p>

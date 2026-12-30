@@ -4,5 +4,5 @@
     <text x="62" y="44" font-family="GMono" font-weight="500" font-size="15.5" fill="#ffffff" text-anchor="middle" letter-spacing="3">NOW</text>
     <circle cx="140" cy="38" r="5" fill="#16a34a"/>
     <circle class="pulse" cx="140" cy="38" r="5" fill="#16a34a"/>
-    <text x="160" y="44" font-family="-apple-system, 'PingFang SC', 'Geist', sans-serif" font-weight="500" font-size="15.5" fill="#0f172a">正在打磨 OpenGEO：面向编程 Agent 的开源 GEO 技能，拆解 AI 为何推竞品并直接给改页方案 · npx skills add cooleryu/opengeo</text>
+    <text x="160" y="44" font-family="-apple-system, 'PingFang SC', 'Geist', sans-serif" font-weight="500" font-size="15.5" fill="#0f172a">打磨 OpenGEO：Claude Code / Codex / Antigravity 开源 GEO 技能与远程 MCP（拆解 AI 引用并改页）· npx skills add cooleryu/opengeo</text>
   </svg>

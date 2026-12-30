@@ -1,29 +1,29 @@
 <p align="center">
-  <a href="https://getopengeo.com"><img src="assets/hero.svg" width="100%" alt="Meet Yu — Creator of OpenGEO: MIT GEO skill for Claude Code, Cursor & Codex that explains why AI cites rivals and writes targeted page fixes, with 6 merged upstream PRs in Microsoft, PydanticAI, Chrome DevTools MCP, IBM, HeyGen, and OpenLIT" /></a>
+  <a href="https://getopengeo.com?utm_source=github"><img src="assets/hero.svg" width="100%" alt="Meet Yu: Creator of OpenGEO, MIT GEO skill and Remote MCP for Claude Code, Codex, Antigravity &amp; Cursor that explains why AI cites rivals and writes targeted page fixes, with 6 merged upstream PRs in Microsoft, PydanticAI, Chrome DevTools MCP, IBM, HeyGen, and OpenLIT" /></a>
 </p>
 
 <p align="center">
-  <a href="https://getopengeo.com"><img src="assets/pill-site.svg" height="34" alt="getopengeo.com" /></a>
+  <a href="https://getopengeo.com?utm_source=github"><img src="assets/pill-site.svg" height="34" alt="getopengeo.com" /></a>
   <a href="https://github.com/cooleryu/opengeo"><img src="assets/pill-opengeo.svg" height="34" alt="OpenGEO" /></a>
   <a href="https://www.skills.sh/cooleryu/opengeo/ai-search-visibility-check"><img src="assets/pill-skills.svg" height="34" alt="skills.sh" /></a>
   <a href="https://dev.to/cooleryu"><img src="assets/pill-devto.svg" height="34" alt="DEV.to" /></a>
   <a href="https://x.com/idkatbro"><img src="assets/pill-x.svg" height="34" alt="X (@idkatbro)" /></a>
-  <a href="mailto:yu@getopengeo.com"><img src="assets/pill-email.svg" height="34" alt="Email" /></a>
+  <a href="mailto:hello@getopengeo.com"><img src="assets/pill-email.svg" height="34" alt="Email (hello@getopengeo.com)" /></a>
   <a href="README.zh-CN.md"><img src="assets/pill-zh.svg" height="34" alt="中文" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/cooleryu/opengeo"><img src="assets/now.svg" width="100%" alt="Now: Shipping OpenGEO — MIT GEO skill for Claude Code, Cursor & Codex that explains why AI cites rivals and writes targeted page fixes. Install via npx skills add cooleryu/opengeo" /></a>
+  <a href="https://github.com/cooleryu/opengeo"><img src="assets/now.svg" width="100%" alt="Now: Shipping OpenGEO, MIT GEO skill and Remote MCP for Claude Code, Codex, Antigravity &amp; Cursor (#1 free GEO audit MCP in ChatGPT). Install via npx skills add cooleryu/opengeo" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="assets/section-01.svg" width="100%" alt="01 / Featured Work — What I've built and shipped" />
+  <img src="assets/section-01.svg" width="100%" alt="01 / Featured Work: What I've built and shipped" />
 </p>
 
 <p align="center">
-  <a href="https://getopengeo.com"><img src="assets/card-opengeo.svg" width="32%" alt="OpenGEO: MIT GEO skill for Claude Code, Cursor & Codex that explains why AI cites rivals, writes targeted page fixes, and re-tests" /></a>
+  <a href="https://getopengeo.com?utm_source=github"><img src="assets/card-opengeo.svg" width="32%" alt="OpenGEO: MIT GEO skill and Remote MCP for Claude Code, Codex, Antigravity &amp; Cursor that explains why AI cites rivals, writes targeted page fixes, and re-tests" /></a>
   <a href="https://github.com/pulls?q=is%3Apr+author%3Acooleryu+is%3Amerged+-user%3Acooleryu"><img src="assets/card-upstream.svg" width="32%" alt="6 Merged Upstream PRs in Microsoft, PydanticAI, Chrome DevTools MCP, IBM, HeyGen, and OpenLIT" /></a>
   <a href="https://github.com/cooleryu/ContextAdapt"><img src="assets/card-contextadapt.svg" width="32%" alt="ContextAdapt: Deterministic local provenance guard for AI agents" /></a>
 </p>
