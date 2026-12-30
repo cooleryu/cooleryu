@@ -7,7 +7,7 @@
   <a href="https://github.com/cooleryu/opengeo"><img src="assets/pill-opengeo.svg" height="34" alt="OpenGEO" /></a>
   <a href="https://www.skills.sh/cooleryu/opengeo/ai-search-visibility-check"><img src="assets/pill-skills.svg" height="34" alt="skills.sh" /></a>
   <a href="https://dev.to/cooleryu"><img src="assets/pill-devto.svg" height="34" alt="DEV.to" /></a>
-  <a href="https://x.com/idkatbro"><img src="assets/pill-x.svg" height="34" alt="X (@idkatbro)" /></a>
+  <a href="https://x.com/DylanWoodsMe"><img src="assets/pill-x.svg" height="34" alt="X (@DylanWoodsMe)" /></a>
   <a href="mailto:hello@getopengeo.com"><img src="assets/pill-email.svg" height="34" alt="Email (hello@getopengeo.com)" /></a>
   <a href="README.zh-CN.md"><img src="assets/pill-zh.svg" height="34" alt="中文" /></a>
 </p>
